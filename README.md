@@ -33,7 +33,3 @@ Based on the preliminary analysis of the order data:
 These findings highlight key aspects of customer behavior and order characteristics, providing a basis for further, more detailed analysis and strategic decision-making. The project successfully demonstrates how basic Pandas operations can yield valuable business intelligence from transactional data.
 '''
 
-# The original code for crosstab is below, uncomment to run it if needed.
-# print(pd.crosstab(df['Category'], df['Payment_Method']))
-
-print(readme_aim)
